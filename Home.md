@@ -1,1 +1,20 @@
-Hello World.
+# The Kinetix hand
+                                     
+
+Use this link to get these pages in French or other google translate supported language: https://github-com.translate.goog/reivaxy/kinetix/wiki?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr
+
+The goal of this project is to provide an easy to print and easy to assemble cheap motorized hand.
+
+For now the cost is estimated to be under $50.
+
+https://github.com/reivaxy/kinetix/assets/3592991/b644f965-3c86-4bcd-a1fd-c3cf471b4016
+
+Leveraging the modern and elegant design of the Kinetic Hand, created and released by Mat Bowtell, it adds servo motors and an esp32 based command board with the following features, some of which are still Work In Progress.
+
+- each finger can be driven independently of the others
+- current monitoring for each finger allowing some pressure control
+- automatic calibration of each finger course (thanks to current monitoring)
+- blue tooth connectivity, allowing advanced settings through a smart phone application, voice control, etc.
+                                                                                                          
+
+These pages are intended to provide help in building this device.
