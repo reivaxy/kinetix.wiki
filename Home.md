@@ -5,7 +5,7 @@ Use this link to get these pages in French or other google translate supported l
 
 The goal of this project is to provide an easy to print and easy to assemble cheap motorized hand.
 
-For now the cost is estimated to be under $50.
+For now the cost is estimated to be around $60.
 
 https://github.com/reivaxy/kinetix/assets/3592991/b644f965-3c86-4bcd-a1fd-c3cf471b4016
 
