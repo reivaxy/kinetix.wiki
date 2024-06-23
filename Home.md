@@ -17,4 +17,8 @@ Leveraging the modern and elegant design of the Kinetic Hand, created and releas
 - blue tooth connectivity, allowing advanced settings through a smart phone application, voice control, etc.
                                                                                                           
 
-These pages are intended to provide help in building this device.
+These pages are intended to provide help in building this device. Please get in touch if you are stuck!
+
+https://github.com/reivaxy/kinetix/assets/3592991/4c5bb1f3-4787-4d28-9340-1d390934b86f
+
+
