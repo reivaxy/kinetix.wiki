@@ -7,6 +7,8 @@ The goal of this project is to provide an easy to print and easy to assemble che
 
 For now the cost is estimated to be around $60.
 
+I want to thank Connie Marchek, Bernard Fallourd and Mikael Alhadeff for the precious feedback that helped improve these pages!
+
 https://github.com/reivaxy/kinetix/assets/3592991/b644f965-3c86-4bcd-a1fd-c3cf471b4016
 
 Leveraging the modern and elegant design of the Kinetic Hand, created and released by Mat Bowtell, it adds servo motors and an esp32 based command board with the following features, some of which are still Work In Progress.
