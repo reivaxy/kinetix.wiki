@@ -5,7 +5,7 @@ Use this link to get these pages in French or other google translate supported l
 
 The goal of this project is to provide an easy to print and easy to assemble cheap motorized hand.
 
-For now the cost is estimated to be around $60.
+For now the cost is estimated to be around $60, and the weight is less than 300g.
 
 I want to thank Connie Marchek, Bernard Fallourd and Mikael Alhadeff for the precious feedback that helped improve these pages!
 
