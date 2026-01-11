@@ -7,7 +7,7 @@ The goal of this project is to provide an easy to print and easy to assemble che
 
 The cost is estimated less than $40, depending on where your order parts from, and the weight is less than 300g.
 
-I want to thank Connie Marchek, Bernard Fallourd and Mikael Alhadeff for the precious feedback that helped improve these pages!
+I want to thank Connie Marchek, Bernard Fallourd, Mikael Alhadeff and Thomas Julien for the precious feedback that helped improve these pages!
 
 https://github.com/reivaxy/kinetix/assets/3592991/4c5bb1f3-4787-4d28-9340-1d390934b86f
 
