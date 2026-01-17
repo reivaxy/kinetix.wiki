@@ -1,10 +1,7 @@
-
-
 [[Home]]
 
-
 <details open>
-<summary><strong>🔧 Basics</strong></summary>
+<summary><strong>🪛 Basics</strong></summary>
 
 - [[01. Printing]]
 - [[02. Parts]]
